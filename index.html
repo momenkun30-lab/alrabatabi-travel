@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وكالة الرباطابي للسفر والسياحة | أم درمان ونهر النيل</title>
+<meta name="description" content="تذاكر طيران وبواخر وتأشيرات زيارة وعمرة رمضان. اطلب حجزك عبر واتساب.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SD">
+<meta property="og:title" content="وكالة الرباطابي للسفر والسياحة">
+<meta property="og:description" content="طيران، بواخر، تأشيرات زيارة وعمرة رمضان في أم درمان وولاية نهر النيل">
+<meta name="theme-color" content="#0B1F33">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home">
+   <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="24" r="17" fill="none" stroke="#126099" stroke-width="2.5"/><path d="M7 24h34M24 7c-11 10-11 24 0 34M24 7c11 10 11 24 0 34" fill="none" stroke="#126099" stroke-width="1.5"/><path d="M42 6 22 20l-9-2-3 3 9 5 1 10 3-2 2-9z" fill="#D49B35"/></svg>
+   <img class="logo" src="./images/logo.png" alt="" width="44" height="44">
+   <span><b>وكالة الرباطابي</b><small>للسفر والسياحة</small></span>
+  </a>
+  <span class="pill" data-followers></span>
+  <a class="btn ghost" data-tel="0">اتصال</a>
+  <a class="btn wa" data-wa="0">واتساب</a>
+ </div>
+ <nav class="wrap"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#umrah">عمرة رمضان</a><a href="#docs">الأوراق المطلوبة</a><a href="#contact">المكاتب والتواصل</a></nav>
+</header>
+<main>
+<section id="home" class="hero">
+ <img class="bg" src="./images/hero.jpg" alt="">
+ <div class="wrap">
+  <h1>سفرك وعُمرتك وتأشيراتك… بحجز مرتّب وإجراءات واضحة</h1>
+  <p>تذاكر طيران وبواخر وتخليص تأشيرات الزيارة وعمرة رمضان عبر مكتب أم درمان وولاية نهر النيل</p>
+  <div class="actions"><a class="btn gold" href="#booking">ابدأ طلب حجز</a><a class="btn wa" data-wa="0">تواصل عبر واتساب</a></div>
+  <div class="stubs">
+   <button data-pick="طيران">طيران</button><button data-pick="باخرة">بواخر</button><button data-pick="عمرة رمضان">عمرة رمضان</button><button data-pick="تأشيرة زيارة">زيارات</button>
+  </div>
+ </div>
+</section>
+
+<section id="services" class="wrap">
+ <h2>خدماتنا</h2>
+ <p class="note">الأسعار: يُحدَّد حسب الوجهة والتاريخ عند التواصل</p>
+ <div class="grid">
+  <article><h3>✈️ تذاكر الطيران</h3><p>حجز رحلاتك على شركات الطيران التالية:</p><div class="tags" data-airlines></div><button class="btn" data-pick="طيران">اطلب هذه الخدمة</button></article>
+  <article><h3>🚢 البواخر والرحلات البحرية</h3><p>تذاكر البواخر مع ترتيب موعد رحلتك.</p><button class="btn" data-pick="باخرة">اطلب هذه الخدمة</button></article>
+  <article><h3>🛂 تأشيرات الزيارة</h3><p>متابعة وتخليص كامل للإجراءات. قرار منح التأشيرة يعود للجهة المختصة.</p><button class="btn" data-pick="تأشيرة زيارة">اطلب هذه الخدمة</button></article>
+ </div>
+ <article id="umrah" class="umrah">
+  <svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><path d="M10 20 34 10l20 9v30L30 60 10 49z" fill="#05111f"/><path d="m10 28 20 10 24-11v5L30 43 10 33z" fill="#F5B841"/></svg>
+  <h2>عمرة رمضان</h2>
+  <p>باقات وتأشيرات العمرة. أرسل عدد المعتمرين والموعد المناسب لتصلك التفاصيل من الوكالة.</p>
+  <button class="btn gold" data-pick="عمرة رمضان">اطلب هذه الخدمة</button>
+ </article>
+</section>
+
+<section id="booking" class="wrap">
+ <h2>طلب حجز أو استفسار</h2>
+ <form id="form" novalidate>
+  <label>نوع الخدمة<select name="service" required><option>طيران</option><option>باخرة</option><option>عمرة رمضان</option><option>تأشيرة زيارة</option></select></label>
+  <label id="airlineBox">شركة الطيران المفضلة<select name="airline"><option>بدون تفضيل</option></select></label>
+  <label>مدينة المغادرة<input name="from" required></label>
+  <label>الوجهة<input name="to" required></label>
+  <label>تاريخ السفر المفضل<input type="date" name="date" required></label>
+  <label>المكتب المفضل<select name="office"></select></label>
+  <label>عدد البالغين<input type="number" name="adults" min="1" max="50" value="1" required></label>
+  <label>عدد الأطفال<input type="number" name="children" min="0" max="50" value="0" required></label>
+  <label>الاسم الكامل<input name="name" autocomplete="name" required></label>
+  <label>رقم الهاتف<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label>
+  <label class="full">ملاحظات<textarea name="notes" rows="3" maxlength="500"></textarea></label>
+  <label class="full">أرسل الطلب إلى<select name="line"></select></label>
+  <p id="error" class="full" role="alert"></p>
+  <button class="btn wa full">إرسال الطلب عبر واتساب</button>
+ </form>
+</section>
+
+<section id="docs" class="wrap">
+ <h2>الأوراق المطلوبة والأسئلة الشائعة</h2>
+ <p class="note">تُؤكَّد القائمة النهائية للأوراق مع إدارة الوكالة حسب نوع التأشيرة والوجهة</p>
+ <details open><summary>قائمة أولية للجواز والتأشيرة</summary><ul><li>جواز سفر ساري (يُفضّل ستة أشهر على الأقل)</li><li>صور شخصية حديثة بخلفية بيضاء</li><li>إثبات الهوية أو الرقم الوطني</li><li>أي مستندات دعوة أو موافقة تخص الوجهة</li></ul></details>
+ <details><summary>كيف أحجز؟</summary><p>املأ النموذج وأرسله عبر واتساب، ثم يؤكد لك موظف الوكالة التوفر والسعر والأوراق.</p></details>
+ <details><summary>ما طرق الدفع؟</summary><p data-payment></p></details>
+ <details><summary>متى يتم الرد؟</summary><p>يتم الرد حسب ساعات عمل المكتب. للأمور العاجلة اتصل هاتفياً.</p></details>
+</section>
+
+<section id="contact" class="wrap">
+ <h2>المكاتب والتواصل</h2>
+ <img class="photo" src="./images/office.jpg" alt="مكتب وكالة الرباطابي" loading="lazy">
+ <div class="grid" id="offices"></div>
+</section>
+</main>
+<footer><p data-rep></p><p data-followers></p><p>© <span id="year"></span> وكالة الرباطابي للسفر والسياحة. جميع الحقوق محفوظة.</p></footer>
+<script src="./js/config.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
